@@ -57,8 +57,6 @@ The time used is not accurate at all, just a wary rough estimation
 | Making readme                                 | 1                       |
 | all                                           | 34.5                    |
 
-## Short video
-TODO: insert Youtube link
 ## References / inspiration
 An excellent video on portal mechanics in video games:
 https://www.youtube.com/watch?v=cWpFZbjtSQg&t=14s
